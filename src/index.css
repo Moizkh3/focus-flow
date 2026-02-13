@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#f8faff] text-slate-900 min-h-screen font-sans antialiased;
+  }
+}
+
+@theme {
+  --color-project: #c3d1ff;
+  --color-work: #d1f4e6;
+  --color-daily: #d8b4fe;
+  --color-groceries: #fde68a;
+
+  --color-project-icon: #4f46e5;
+  --color-work-icon: #059669;
+  --color-daily-icon: #7c3aed;
+  --color-groceries-icon: #d97706;
+}
+
+@keyframes check-bounce {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(0.8);
+  }
+}
+
+.animate-check {
+  animation: check-bounce 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.shadow-soft {
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
